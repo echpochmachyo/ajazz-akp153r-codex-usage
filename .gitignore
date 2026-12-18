@@ -1,0 +1,7 @@
+node_modules/
+*.exe
+*.log
+status.txt
+auth.json
+.env*
+*.jsonl
