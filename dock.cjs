@@ -780,8 +780,8 @@ function renderUsageSvg(snapshot, settings2, state = {}) {
 function palette(level) {
   if (level === "critical") {
     return {
-      bg: "#15121d",
-      panel: "#1d1421",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#ff335d",
       soft: "#ffb1c0",
       text: "#fff8fb",
@@ -792,8 +792,8 @@ function palette(level) {
   }
   if (level === "red") {
     return {
-      bg: "#15121d",
-      panel: "#1b1624",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#ffb020",
       soft: "#ffd28a",
       text: "#fffaf1",
@@ -804,8 +804,8 @@ function palette(level) {
   }
   if (level === "yellow") {
     return {
-      bg: "#14151c",
-      panel: "#181b25",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#f6d84d",
       soft: "#fff2a6",
       text: "#fffbe5",
@@ -815,13 +815,13 @@ function palette(level) {
     };
   }
   return {
-    bg: "#071312",
-    panel: "#111a25",
+    bg: "#000000",
+    panel: "#000000",
     accent: "#34e977",
     soft: "#9dffbe",
     text: "#f6fff8",
     muted: "#9ba9a9",
-    track: "#263241",
+    track: "#303030",
     flash: "#16352d"
   };
 }
@@ -994,11 +994,11 @@ function renderErrorSvg(error40) {
 }
 function errorState(error40) {
   const labels = { ACCESS: ["ACCESS", "DENIED"], AUTH_READ: ["AUTH FILE", "UNREADABLE"], AUTH_FORMAT: ["AUTH FILE", "INVALID"], AUTH_CONFIG: ["CONFIG", "CHECK"], STORAGE: ["AUTH STORE", "CHECK"], API_KEY: ["API KEY", "UNSUPPORTED"], TIMEOUT: ["TIMEOUT", "RETRY"], RATE_LIMIT: ["RATE LIMIT", "WAIT"], SERVER: ["SERVICE", "RETRY"] };
-  if (labels[error40.code]) return { bg: "#120f18", panel: "#1b1422", accent: "#ffb020", label: labels[error40.code][0], sub: labels[error40.code][1], size: "18", icon: '<path d="M72 31v24" stroke="#ffb020" stroke-width="8" stroke-linecap="round"/>' };
+  if (labels[error40.code]) return { bg: "#000000", panel: "#000000", accent: "#ffb020", label: labels[error40.code][0], sub: labels[error40.code][1], size: "18", icon: '<path d="M72 31v24" stroke="#ffb020" stroke-width="8" stroke-linecap="round"/>' };
   if (error40.code === "LOGIN") {
     return {
-      bg: "#101722",
-      panel: "#151d2b",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#34e977",
       label: "LOGIN",
       sub: "CODEX",
@@ -1008,8 +1008,8 @@ function errorState(error40) {
   }
   if (error40.code === "AUTH") {
     return {
-      bg: "#171019",
-      panel: "#211522",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#ffb020",
       label: "AUTH",
       sub: "SIGN IN",
@@ -1019,8 +1019,8 @@ function errorState(error40) {
   }
   if (error40.code === "NETWORK") {
     return {
-      bg: "#10141c",
-      panel: "#171d28",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#60a5fa",
       label: "NETWORK",
       sub: "RETRY",
@@ -1030,8 +1030,8 @@ function errorState(error40) {
   }
   if (error40.code === "ENDPOINT") {
     return {
-      bg: "#181015",
-      panel: "#221820",
+      bg: "#000000",
+      panel: "#000000",
       accent: "#ff5f7c",
       label: "API",
       sub: "CHANGED",
@@ -1040,8 +1040,8 @@ function errorState(error40) {
     };
   }
   return {
-    bg: "#120f18",
-    panel: "#1b1422",
+    bg: "#000000",
+    panel: "#000000",
     accent: "#ffb020",
     label: "RETRY",
     sub: "USAGE",
